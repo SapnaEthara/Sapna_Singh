@@ -1,0 +1,31 @@
+                                         Rubrics
+1.	The landing page displays the project name exactly as "NexaPlay".
+2.	The landing page displays the tagline exactly as "Play More. Win More."
+3.	The landing page hero section contains a button labeled "Play Now Free".
+4.	The landing page contains a feature card labeled "Instant Matchmaking".
+5.	The landing page contains a feature card labeled "Browser-Based Gameplay".
+6.	The landing page contains a feature card labeled "Live Leaderboards".
+7.	The landing page displays a live activity ticker showing the current number of active players on the platform.
+8.	The landing page activity ticker updates the active player count every 10 seconds without a page reload.
+9.	The landing page contains a game preview carousel showing all five launch titles.
+10.	Users can register using an email address and password.
+11.	Registered users can log in using valid credentials.
+12.	Users can authenticate using Google OAuth.
+13.	The game catalogue search bar filters game titles in real time as the user types.
+14.	The game catalogue page contains a genre filter panel with one checkbox per genre.
+15.	The player dashboard contains a recent games list showing the last 10 completed games.
+16.	The player dashboard contains a quick-play section showing the three most recently played games each with a Play Again button.
+17.	The matchmaking system begins widening the skill window after the player has been queuing for 30 seconds.
+18.	A player who does not confirm readiness in the lobby within 60 seconds is removed from the lobby automatically.
+19.	A player removed from the lobby for not confirming readiness receives a 2-minute penalty before re-entering the matchmaking queue.
+20.	The game canvas in the Game Room occupies 70 percent of the viewport width.
+21.	On viewports below 768 px, the chat panel collapses into a toggle drawer accessible via a chat icon button.
+22.	A chat message containing a banned word is blocked and does not appear for any player in the room.
+23.	A player who triggers the profanity filter three times in one session is muted for the remainder of that session.
+24.	A player individually muted by another player remains muted for 24 hours across all subsequent sessions.
+25.	The global leaderboard displays the top 100 players ranked by total points across all game titles.
+26.	Each per-game leaderboard displays the top 100 players for that individual game title.
+27.	The top 3 players on each weekly leaderboard receive a badge on their profile after the weekly reset.
+28.	The results screen displays a Win or Loss banner after every game session ends.
+29.	The results screen displays a side-by-side comparison of both players' stats for the completed match.
+30.	A player who sends more than 60 input events per second in a game session is disconnected immediately by the server.
